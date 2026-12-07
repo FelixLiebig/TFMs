@@ -5,13 +5,13 @@ Dieses Projekt enthält ein interaktives Google Colab Notebook, mit dem du den C
 ### Notebook öffnen
 Klicke auf den folgenden Button, um das Notebook direkt in Google Colab zu starten:
 
-### Notebook Vergleich (Kundenabwanderung)
+### Notebook Klassifikation (Customer-Churn-Dataset)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FelixLiebig/TFMs/blob/main/notebook.ipynb)
 
 <br>
 
-### Notebook Vergleich (Beton)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FelixLiebig/TFMs/blob/main/Betonfestigkeit_RF_vs_TabPFN.ipynb)
+### Notebook Regression (California-Housing-Dataset)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FelixLiebig/TFMs/blob/main/Cali-Housing-Regression.ipynb)
 
 <br>
 
