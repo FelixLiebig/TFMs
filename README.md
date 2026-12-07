@@ -6,7 +6,7 @@ Dieses Projekt enthält ein interaktives Google Colab Notebook, mit dem du den C
 Klicke auf den folgenden Button, um das Notebook direkt in Google Colab zu starten:
 
 ### Notebook Klassifikation (Customer-Churn-Dataset)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FelixLiebig/TFMs/blob/main/Cust-Churn-Klassification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FelixLiebig/TFMs/blob/main/Cust-Churn-Klassifikation.ipynb)
 
 <br>
 
